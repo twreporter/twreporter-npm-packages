@@ -89,7 +89,7 @@ export function fetchAFullPost(slug, jwt = '', timeout = apiConfig.timeout) {
 
     return axios
       .get(url, config)
-      .then(response => {
+      .then((response) => {
         const successAction = {
           type: types.selectedPost.read.success,
           payload: {
@@ -99,7 +99,7 @@ export function fetchAFullPost(slug, jwt = '', timeout = apiConfig.timeout) {
         dispatch(successAction)
         return successAction
       })
-      .catch(error => {
+      .catch((error) => {
         const failAction = errorActionCreators.axios(
           error,
           types.selectedPost.read.failure
@@ -136,7 +136,7 @@ function _fetchPosts(
   }
   return axios
     .get(url, config)
-    .then(response => {
+    .then((response) => {
       const successAction = {
         type: successActionType,
         payload: _.merge(
@@ -150,7 +150,7 @@ function _fetchPosts(
       dispatch(successAction)
       return successAction
     })
-    .catch(error => {
+    .catch((error) => {
       const failAction = errorActionCreators.axios(error, failureActionType)
       failAction.payload = _.merge(failAction.payload, defaultPayload)
       dispatch(failAction)
@@ -209,7 +209,7 @@ export function fetchRelatedPostsOfAnEntity(
     const targetRelatedPostsIds = more.slice(0, limit)
 
     // filter out those related posts already fetched
-    const idsToRequest = _.filter(targetRelatedPostsIds, id => {
+    const idsToRequest = _.filter(targetRelatedPostsIds, (id) => {
       return allPostIds.indexOf(id) === -1
     })
 
@@ -274,7 +274,7 @@ function fetchPostsByListId(
   isToggleBookmark = false
 ) {
   return (dispatch, getState) => {
-    const fail = reason => {
+    const fail = (reason) => {
       const action = {
         type: types.postsByListId.read.failure,
         payload: {
@@ -319,7 +319,7 @@ function fetchPostsByListId(
       offset,
     }
     if (listType === 'latest') {
-      params.sort = '-published_date'
+      params.sort = '-published_date,-updated_at'
     } else if (listType === 'category_set_id') {
       const [categoryId, subcategoryId] = _.split(listId, '_')
       params.category_id = categoryId
@@ -366,10 +366,13 @@ export function fetchPostsByCategoryListId(
   timeout = apiConfig.timeout
 ) {
   return (dispatch, getState) => {
-    return fetchPostsByListId(listId, 'category_id', limit, page, timeout)(
-      dispatch,
-      getState
-    )
+    return fetchPostsByListId(
+      listId,
+      'category_id',
+      limit,
+      page,
+      timeout
+    )(dispatch, getState)
   }
 }
 
@@ -418,10 +421,13 @@ export function fetchPostsByCategorySetListId(
   timeout = apiConfig.timeout
 ) {
   return (dispatch, getState) => {
-    return fetchPostsByListId(listId, 'category_set_id', limit, page, timeout)(
-      dispatch,
-      getState
-    )
+    return fetchPostsByListId(
+      listId,
+      'category_set_id',
+      limit,
+      page,
+      timeout
+    )(dispatch, getState)
   }
 }
 
