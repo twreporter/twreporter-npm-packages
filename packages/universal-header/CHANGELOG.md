@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.3.3-rc.0](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Funiversal-header%403.3.2...%40twreporter%2Funiversal-header%403.3.3-rc.0) (2026-12-07)
+
+**Note:** Version bump only for package @twreporter/universal-header
+
 ## [3.3.2](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Funiversal-header%403.3.2-rc.1...%40twreporter%2Funiversal-header%403.3.2) (2026-09-20)
 
 **Note:** Version bump only for package @twreporter/universal-header

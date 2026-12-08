@@ -53,7 +53,8 @@ const CardContainer = styled.div`
   max-width: 320px;
   min-width: 296px;
   border-radius: 16px;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.05),
+  box-shadow:
+    0px 4px 4px rgba(0, 0, 0, 0.05),
     inset 2px 2px 4px rgba(255, 255, 255, 0.5),
     inset -2px -2px 2px rgba(0, 0, 0, 0.15);
   aspect-ratio: 1/1.6;
@@ -159,6 +160,7 @@ const StyledP1 = styled(P1)`
 
 const MobileMemberRoleCard = ({
   role = MEMBER_ROLE.explorer,
+  titleAssetKey = role,
   releaseBranch = BRANCH.master,
   email = '',
   joinDate = '',
@@ -169,7 +171,7 @@ const MobileMemberRoleCard = ({
   hideInfo = true,
 }) => {
   const logoUrl = `https://www.twreporter.org/assets/user-role-card/${releaseBranch}/${role}_logo.png`
-  const titleUrl = `https://www.twreporter.org/assets/user-role-card/${releaseBranch}/${role}_title.svg`
+  const titleUrl = `https://www.twreporter.org/assets/user-role-card/${releaseBranch}/${titleAssetKey}_title.svg`
   const markUrl = `https://www.twreporter.org/assets/user-role-card/${releaseBranch}/${role}_mark.png`
 
   return (
@@ -236,6 +238,7 @@ const MobileMemberRoleCard = ({
 
 MobileMemberRoleCard.propTypes = {
   role: PropTypes.oneOf(Object.values(MEMBER_ROLE)),
+  titleAssetKey: PropTypes.string,
   releaseBranch: BRANCH_PROP_TYPES,
   email: PropTypes.string,
   joinDate: PropTypes.string,
