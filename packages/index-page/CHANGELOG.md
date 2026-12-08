@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.3.3](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Findex-page%402.3.3-rc.0...%40twreporter%2Findex-page%402.3.3) (2026-12-08)
+
+**Note:** Version bump only for package @twreporter/index-page
+
 ## [2.3.3-rc.0](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Findex-page%402.3.2...%40twreporter%2Findex-page%402.3.3-rc.0) (2026-12-07)
 
 **Note:** Version bump only for package @twreporter/index-page
