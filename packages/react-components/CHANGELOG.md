@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [9.13.0](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Freact-components%409.13.0-rc.0...%40twreporter%2Freact-components%409.13.0) (2026-12-08)
+
+**Note:** Version bump only for package @twreporter/react-components
+
+# [9.13.0-rc.0](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Freact-components%409.12.2...%40twreporter%2Freact-components%409.13.0-rc.0) (2026-12-07)
+
+### Features
+
+- **react-components:** support alternate mobile member card titles ([c31f08e](https://github.com/twreporter/twreporter-npm-packages/commit/c31f08ed44f97d3b5e7431fcdb5135636791ad9f))
+
 ## [9.12.2](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Freact-components%409.12.2-rc.1...%40twreporter%2Freact-components%409.12.2) (2026-09-20)
 
 **Note:** Version bump only for package @twreporter/react-components
