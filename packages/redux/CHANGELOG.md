@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [8.6.0-rc.0](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Fredux%408.5.0...%40twreporter%2Fredux%408.6.0-rc.0) (2026-12-09)
+
+### Features
+
+- **redux:** sort by updated_at ([e86d0f6](https://github.com/twreporter/twreporter-npm-packages/commit/e86d0f653b631f87c79a42bd58f4e40f80f43bc2))
+
 # [8.5.0](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Fredux%408.5.0-rc.1...%40twreporter%2Fredux%408.5.0) (2026-09-20)
 
 **Note:** Version bump only for package @twreporter/redux
