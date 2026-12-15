@@ -319,7 +319,7 @@ function fetchPostsByListId(
       offset,
     }
     if (listType === 'latest') {
-      params.sort = '-published_date,-updated_at'
+      params.sort = '-published_date'
     } else if (listType === 'category_set_id') {
       const [categoryId, subcategoryId] = _.split(listId, '_')
       params.category_id = categoryId
