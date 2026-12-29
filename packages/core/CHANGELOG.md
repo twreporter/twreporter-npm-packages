@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.30.0](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Fcore%401.30.0-rc.0...%40twreporter%2Fcore%401.30.0) (2026-12-29)
+
+**Note:** Version bump only for package @twreporter/core
+
 # [1.30.0-rc.0](https://github.com/twreporter/twreporter-npm-packages/compare/%40twreporter%2Fcore%401.29.1...%40twreporter%2Fcore%401.30.0-rc.0) (2026-12-28)
 
 ### Features
